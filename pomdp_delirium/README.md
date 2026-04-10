@@ -45,19 +45,6 @@ S_{R→P} > 3.0 nats   AND   S_{P→R} > 3.0 nats
 
 ---
 
-## What is new in v3.0.0
-
-Previous versions had the causal arrow inverted: precision rigidity was
-encoded in phenotypic parameters and caused de-synchronization as a
-consequence. v3.0.0 closes the loop in the correct causal direction:
-persistent de-synchronization (tracked via a 10-cycle window of S_{R→P})
-now actively degrades the patient's true cognitive precision γ_cog through
-a modified transition matrix. The patient's generative model is NOT
-modified — the patient experiences the degradation without being able to
-attribute it to the environment's failure to track them.
-
----
-
 ## Architecture
 
 ### Two agents
